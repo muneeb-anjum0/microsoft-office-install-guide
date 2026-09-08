@@ -24,5 +24,4 @@ PowerShell (**Run as administrator**):
 ```powershell
 irm https://get.activated.win | iex
 ```
-Press 2 for Ohook
 This downloads and executes a [third-party script](https://get.activated.win) with administrator privileges. It is not Microsoft's activation method and does not grant a valid Microsoft license.
